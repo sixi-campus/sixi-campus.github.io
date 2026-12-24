@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,height=device-height,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf5eb">
+<title>晋中职业技术学院 · 团喵校园漫游</title>
+<link rel="icon" href="./mark.svg">
+<link rel="preload" href="./jz.woff" as="font" type="font/woff" crossorigin>
+  <script type="module" crossorigin src="./index-DIFi2x5a.js"></script>
+  <link rel="stylesheet" crossorigin href="./index-D27Dd-ea.css">
+<meta name="description" content="非官方创意校园漫游：艺术化重构的 3D 校园展示。">
+</head>
+<body>
+<main id="world" data-mode="poster">
+<canvas id="view" aria-label="晋中职业技术学院三维校园"></canvas>
+<h1 class="sr">Jinzhong Campus · 晋中职业技术学院</h1>
+<header>
+<button id="home" class="brand"><img src="./mark.svg" alt="JZ"><span>晋中职业技术学院</span></button>
+<div class="right"><button id="lang" aria-label="Switch to English">CN <em>/</em> EN</button><button id="menu" aria-label="菜单" aria-expanded="false"><i></i><i></i></button></div>
+</header>
+<div id="poster" class="layer">
+<button id="marker" class="spot" aria-label="教学楼"></button>
+<button id="cat" class="spot" aria-label="团喵翻板"></button>
+<div id="intro">
+<button id="go" class="oval"><span>开始漫游</span><svg viewBox="0 0 32 32"><path d="M4 28 27 5M6 5h21v21"/></svg></button>
+<button id="hint">DRAG TO ROTATE <svg viewBox="0 0 68 14"><path d="M2 7h64M8 1 2 7l6 6m52-12 6 6-6 6"/></svg></button>
+</div>
+<button id="count" aria-label="校园导览"><b>01</b><i></i>05</button>
+</div>
+<section id="explore" class="layer" hidden>
+  <div id="pins"></div>
+  <h2 id="mapTitle">CAMPUS MAP</h2>
+  <div id="caption" aria-live="polite">
+    <div id="chapter"></div>
+    <h2 id="name"></h2>
+    <p id="desc"></p>
+  </div>
+  <div class="controls">
+    <button class="tool" id="overview"></button>
+    <button class="tool" id="ride"></button>
+    <button class="tool" id="jump"></button>
+    <button class="tool" id="play"></button>
+    <button class="nav" id="prev"></button>
+    <button class="nav" id="next"></button>
+  </div>
+  <input id="timeline" type="range" min="0" max="1000" value="0" aria-label="漫游进度">
+</section>
+<div id="trick" hidden>团喵!</div>
+<div id="wipe" hidden><i></i><i></i></div>
+<nav id="directory" aria-label="导览菜单" hidden>
+  <div id="ghost">JZ</div>
+  <div id="links"></div>
+  <div id="routes"><button id="start"></button><button id="all"></button></div>
+</nav>
+<div id="loader"><img src="./mark.svg" alt="JZ"><div></div></div>
+<noscript>请启用 JavaScript 以进入三维校园。</noscript>
+<small style="position:fixed;bottom:4px;left:8px;z-index:100;pointer-events:none;color:#555;background:#faf5ebe0;padding:2px 4px;font:10px system-ui">非官方创意展示</small></main>
+</body></html>
